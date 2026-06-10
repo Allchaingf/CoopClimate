@@ -7,18 +7,56 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3A7C26922FC798C4009212A9 /* Coop_ClimateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7C26912FC798C4009212A9 /* Coop_ClimateApp.swift */; };
-		3A7C26942FC798C4009212A9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7C26932FC798C4009212A9 /* ContentView.swift */; };
-		3A7C26962FC798C7009212A9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A7C26952FC798C7009212A9 /* Assets.xcassets */; };
-		3A7C26992FC798C7009212A9 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A7C26982FC798C7009212A9 /* Preview Assets.xcassets */; };
+		BB000001000000000000001 /* CoopClimateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75751C2FC853E100CC42C1 /* CoopClimateApp.swift */; };
+		BB000001000000000000002 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75751B2FC853E100CC42C1 /* AppState.swift */; };
+		BB000001000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75751A2FC853E100CC42C1 /* Models.swift */; };
+		BB000001000000000000004 /* ViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575172FC853E000CC42C1 /* ViewModels.swift */; };
+		BB000001000000000000005 /* SharedComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575182FC853E000CC42C1 /* SharedComponents.swift */; };
+		BB000001000000000000006 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75751D2FC853E100CC42C1 /* NotificationManager.swift */; };
+		BB000001000000000000007 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575252FC853E200CC42C1 /* SplashView.swift */; };
+		BB000001000000000000008 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75752D2FC853E300CC42C1 /* OnboardingView.swift */; };
+		BB000001000000000000009 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575292FC853E200CC42C1 /* MainTabView.swift */; };
+		BB00000100000000000000A /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75752A2FC853E300CC42C1 /* DashboardView.swift */; };
+		BB00000100000000000000B /* CoopsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575282FC853E200CC42C1 /* CoopsView.swift */; };
+		BB00000100000000000000C /* ClimateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575242FC853E200CC42C1 /* ClimateView.swift */; };
+		BB00000100000000000000D /* SensorsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575262FC853E200CC42C1 /* SensorsView.swift */; };
+		BB00000100000000000000E /* AlertsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575222FC853E200CC42C1 /* AlertsView.swift */; };
+		BB00000100000000000000F /* TasksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575272FC853E200CC42C1 /* TasksView.swift */; };
+		BB000001000000000000010 /* VentilationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75752B2FC853E300CC42C1 /* VentilationView.swift */; };
+		BB000001000000000000011 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75751F2FC853E100CC42C1 /* HistoryView.swift */; };
+		BB000001000000000000012 /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A75752C2FC853E300CC42C1 /* ReportsView.swift */; };
+		BB000001000000000000013 /* ExpensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575212FC853E200CC42C1 /* ExpensesView.swift */; };
+		BB000001000000000000014 /* NotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575232FC853E200CC42C1 /* NotesView.swift */; };
+		BB000001000000000000015 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A7575202FC853E100CC42C1 /* SettingsView.swift */; };
+		BB000001000000000000016 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A7575192FC853E100CC42C1 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		3A71C9432FC8575400434C7C /* Coop Climate.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Coop Climate.entitlements"; sourceTree = "<group>"; };
+		3A71C9442FC8575800434C7C /* Coop-Climate-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Coop-Climate-Info.plist"; sourceTree = SOURCE_ROOT; };
+		3A7575172FC853E000CC42C1 /* ViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels.swift; sourceTree = "<group>"; };
+		3A7575182FC853E000CC42C1 /* SharedComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedComponents.swift; sourceTree = "<group>"; };
+		3A7575192FC853E100CC42C1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3A75751A2FC853E100CC42C1 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3A75751B2FC853E100CC42C1 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		3A75751C2FC853E100CC42C1 /* CoopClimateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoopClimateApp.swift; sourceTree = "<group>"; };
+		3A75751D2FC853E100CC42C1 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		3A75751F2FC853E100CC42C1 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		3A7575202FC853E100CC42C1 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3A7575212FC853E200CC42C1 /* ExpensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensesView.swift; sourceTree = "<group>"; };
+		3A7575222FC853E200CC42C1 /* AlertsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertsView.swift; sourceTree = "<group>"; };
+		3A7575232FC853E200CC42C1 /* NotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesView.swift; sourceTree = "<group>"; };
+		3A7575242FC853E200CC42C1 /* ClimateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClimateView.swift; sourceTree = "<group>"; };
+		3A7575252FC853E200CC42C1 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		3A7575262FC853E200CC42C1 /* SensorsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensorsView.swift; sourceTree = "<group>"; };
+		3A7575272FC853E200CC42C1 /* TasksView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksView.swift; sourceTree = "<group>"; };
+		3A7575282FC853E200CC42C1 /* CoopsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoopsView.swift; sourceTree = "<group>"; };
+		3A7575292FC853E200CC42C1 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3A75752A2FC853E300CC42C1 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3A75752B2FC853E300CC42C1 /* VentilationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VentilationView.swift; sourceTree = "<group>"; };
+		3A75752C2FC853E300CC42C1 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		3A75752D2FC853E300CC42C1 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		3A7C268E2FC798C4009212A9 /* Coop Climate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Coop Climate.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		3A7C26912FC798C4009212A9 /* Coop_ClimateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coop_ClimateApp.swift; sourceTree = "<group>"; };
-		3A7C26932FC798C4009212A9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		3A7C26952FC798C7009212A9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		3A7C26982FC798C7009212A9 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -32,6 +70,28 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		3A75751E2FC853E100CC42C1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A75752A2FC853E300CC42C1 /* DashboardView.swift */,
+				3A75752C2FC853E300CC42C1 /* ReportsView.swift */,
+				3A7575292FC853E200CC42C1 /* MainTabView.swift */,
+				3A7575242FC853E200CC42C1 /* ClimateView.swift */,
+				3A7575202FC853E100CC42C1 /* SettingsView.swift */,
+				3A7575232FC853E200CC42C1 /* NotesView.swift */,
+				3A7575262FC853E200CC42C1 /* SensorsView.swift */,
+				3A7575282FC853E200CC42C1 /* CoopsView.swift */,
+				3A7575222FC853E200CC42C1 /* AlertsView.swift */,
+				3A75752B2FC853E300CC42C1 /* VentilationView.swift */,
+				3A7575252FC853E200CC42C1 /* SplashView.swift */,
+				3A7575212FC853E200CC42C1 /* ExpensesView.swift */,
+				3A7575272FC853E200CC42C1 /* TasksView.swift */,
+				3A75751F2FC853E100CC42C1 /* HistoryView.swift */,
+				3A75752D2FC853E300CC42C1 /* OnboardingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
 		3A7C26852FC798C4009212A9 = {
 			isa = PBXGroup;
 			children = (
@@ -51,20 +111,18 @@
 		3A7C26902FC798C4009212A9 /* Coop Climate */ = {
 			isa = PBXGroup;
 			children = (
-				3A7C26912FC798C4009212A9 /* Coop_ClimateApp.swift */,
-				3A7C26932FC798C4009212A9 /* ContentView.swift */,
-				3A7C26952FC798C7009212A9 /* Assets.xcassets */,
-				3A7C26972FC798C7009212A9 /* Preview Content */,
+				3A71C9442FC8575800434C7C /* Coop-Climate-Info.plist */,
+				3A71C9432FC8575400434C7C /* Coop Climate.entitlements */,
+				3A75751B2FC853E100CC42C1 /* AppState.swift */,
+				3A75751D2FC853E100CC42C1 /* NotificationManager.swift */,
+				3A7575192FC853E100CC42C1 /* Assets.xcassets */,
+				3A75751C2FC853E100CC42C1 /* CoopClimateApp.swift */,
+				3A7575182FC853E000CC42C1 /* SharedComponents.swift */,
+				3A75751A2FC853E100CC42C1 /* Models.swift */,
+				3A75751E2FC853E100CC42C1 /* Views */,
+				3A7575172FC853E000CC42C1 /* ViewModels.swift */,
 			);
 			path = "Coop Climate";
-			sourceTree = "<group>";
-		};
-		3A7C26972FC798C7009212A9 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				3A7C26982FC798C7009212A9 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,8 +183,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A7C26992FC798C7009212A9 /* Preview Assets.xcassets in Resources */,
-				3A7C26962FC798C7009212A9 /* Assets.xcassets in Resources */,
+				BB000001000000000000016 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -137,8 +194,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A7C26942FC798C4009212A9 /* ContentView.swift in Sources */,
-				3A7C26922FC798C4009212A9 /* Coop_ClimateApp.swift in Sources */,
+				BB000001000000000000001 /* CoopClimateApp.swift in Sources */,
+				BB000001000000000000002 /* AppState.swift in Sources */,
+				BB000001000000000000003 /* Models.swift in Sources */,
+				BB000001000000000000004 /* ViewModels.swift in Sources */,
+				BB000001000000000000005 /* SharedComponents.swift in Sources */,
+				BB000001000000000000006 /* NotificationManager.swift in Sources */,
+				BB000001000000000000007 /* SplashView.swift in Sources */,
+				BB000001000000000000008 /* OnboardingView.swift in Sources */,
+				BB000001000000000000009 /* MainTabView.swift in Sources */,
+				BB00000100000000000000A /* DashboardView.swift in Sources */,
+				BB00000100000000000000B /* CoopsView.swift in Sources */,
+				BB00000100000000000000C /* ClimateView.swift in Sources */,
+				BB00000100000000000000D /* SensorsView.swift in Sources */,
+				BB00000100000000000000E /* AlertsView.swift in Sources */,
+				BB00000100000000000000F /* TasksView.swift in Sources */,
+				BB000001000000000000010 /* VentilationView.swift in Sources */,
+				BB000001000000000000011 /* HistoryView.swift in Sources */,
+				BB000001000000000000012 /* ReportsView.swift in Sources */,
+				BB000001000000000000013 /* ExpensesView.swift in Sources */,
+				BB000001000000000000014 /* NotesView.swift in Sources */,
+				BB000001000000000000015 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,11 +340,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Coop Climate/Coop Climate.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"Coop Climate/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Coop-Climate-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -279,7 +357,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.climatewheather.Coop-Climate";
+				PRODUCT_BUNDLE_IDENTIFIER = com.climatewheather.CoopClimate;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -292,11 +370,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Coop Climate/Coop Climate.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_ASSET_PATHS = "\"Coop Climate/Preview Content\"";
+				DEVELOPMENT_ASSET_PATHS = "";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Coop-Climate-Info.plist";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -307,7 +387,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.climatewheather.Coop-Climate";
+				PRODUCT_BUNDLE_IDENTIFIER = com.climatewheather.CoopClimate;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
